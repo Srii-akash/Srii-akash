@@ -6,11 +6,6 @@ Currently building hands-on experience in:
 → Linux device drivers (I2C, SPI, USB)
 → Embedded C/C++
 → Basic Yocto & Embedded Linux
-I enjoy working close to the hardware — writing drivers, understanding peripherals.
-
-Long-term goal: Join a semiconductor or product company as an Embedded Firmware / Linux Driver engineer 
-
-Always open to learning and connecting with people working in firmware, RTOS, and low-level systems.
 
 
 ## 🌐 Socials:
