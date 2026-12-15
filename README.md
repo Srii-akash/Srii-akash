@@ -1,5 +1,5 @@
-#  About Me:
-Electronics & Communication Engineering student at NIET (Batch of 2029), focused on Embedded Systems and Firmware Development.
+##  About Me:
+<Electronics & Communication Engineering student at NIET (Batch of 2029), focused on Embedded Systems and Firmware Development.
 Currently building hands-on experience in:
  STM32 microcontroller programming
  FreeRTOS based applications
